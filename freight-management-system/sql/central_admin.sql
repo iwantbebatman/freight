@@ -1,0 +1,2 @@
+-- Central admin table
+
